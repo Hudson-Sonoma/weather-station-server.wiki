@@ -27,3 +27,14 @@ opt Both buttons pressed
   
 end
 ```
+
+```
+title Weather Station Upload - time sync
+
+note over Sensor: Note RTC time
+Sensor->Server: Send weather data
+note over Server: Note time POST was received
+note over Server: Process data
+Server->Sensor: Ack weather data, include receive and current time
+note over Sensor: Adjust RTC
+```
