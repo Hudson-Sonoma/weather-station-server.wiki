@@ -37,7 +37,7 @@ These were written for MacOS, but probably work fine on Linux.
   ```
 
 ## Workflows
-[sequence diagram source] used at [websequencediagrams](https://www.websequencediagrams.com/) to make these
+[[sequence diagram source]] used at [websequencediagrams](https://www.websequencediagrams.com/) to make these
 
 ### Setup
 High-ish level overview of setting up a weather station:
